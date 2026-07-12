@@ -1,0 +1,10 @@
+com\githubaccess\controller\AccessReportController.class
+com\githubaccess\service\AccessReportService.class
+com\githubaccess\dto\UserAccess.class
+com\githubaccess\model\Collaborator.class
+com\githubaccess\model\GitHubRepo.class
+com\githubaccess\model\Permissions.class
+com\githubaccess\exception\GlobalExceptionHandler.class
+com\githubaccess\dto\RepoAccess.class
+com\githubaccess\GithubAccessReportApplication.class
+com\githubaccess\service\GitHubService.class

@@ -1,0 +1,10 @@
+D:\Github Access\src\main\java\com\githubaccess\controller\AccessReportController.java
+D:\Github Access\src\main\java\com\githubaccess\dto\RepoAccess.java
+D:\Github Access\src\main\java\com\githubaccess\dto\UserAccess.java
+D:\Github Access\src\main\java\com\githubaccess\exception\GlobalExceptionHandler.java
+D:\Github Access\src\main\java\com\githubaccess\GithubAccessReportApplication.java
+D:\Github Access\src\main\java\com\githubaccess\model\Collaborator.java
+D:\Github Access\src\main\java\com\githubaccess\model\GitHubRepo.java
+D:\Github Access\src\main\java\com\githubaccess\model\Permissions.java
+D:\Github Access\src\main\java\com\githubaccess\service\AccessReportService.java
+D:\Github Access\src\main\java\com\githubaccess\service\GitHubService.java
